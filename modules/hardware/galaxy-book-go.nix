@@ -52,6 +52,9 @@
     "drm_display_helper"
   ];
 
+  # Permite firmwares proprietários (ex.: broadcom-bt-firmware, qcom)
+  nixpkgs.config.allowUnfree = lib.mkDefault true;
+
   # Habilita todos os firmwares disponíveis no linux-firmware (inclui Qualcomm/Adreno/Ath10k/WCN).
   # ATENÇÃO: firmwares específicos da Samsung (como áudio/DSP/modem/board-2.bin do NP340XLA)
   # podem precisar ser extraídos da instalação original do Windows ARM e copiados para:

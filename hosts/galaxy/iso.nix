@@ -27,10 +27,18 @@
     volumeID = lib.mkForce "NIXOS_GALAXY_ARM64";
     makeEfiBootable = true;
     makeUsbBootable = true;
+    # Embute o dtbloader.efi (TravMurav/dtbloader v1.5.5) na partição EFI da ISO
+    contents = [
+      {
+        source = ./efi/dtbloader.efi;
+        target = "/EFI/dtbloader/dtbloader.efi";
+      }
+    ];
   };
 
-  # Embute o repositório config-rag na ISO para o instalador usar na pós-formatação
+  # Embute o repositório config-rag e o dtbloader.efi na ISO para a pós-formatação
   environment.etc."config-rag".source = ../..;
+  environment.etc."galaxy-boot/dtbloader.efi".source = ./efi/dtbloader.efi;
 
   # Ferramentas úteis para diagnóstico de hardware ARM/DTB, partição e instalação
   environment.systemPackages = with pkgs; [

@@ -70,6 +70,12 @@ mount -o "subvol=@nix,${BTRFS_OPTS}" "${PART_ROOT}" /mnt/nix
 mount -o "subvol=@log,${BTRFS_OPTS}" "${PART_ROOT}" /mnt/var/log
 mount -o umask=0077 "${PART_EFI}" /mnt/boot
 
+echo "==> Copiando dtbloader.efi para a partição EFI..."
+if [[ -f /etc/galaxy-boot/dtbloader.efi ]]; then
+  mkdir -p /mnt/boot/EFI/dtbloader
+  cp /etc/galaxy-boot/dtbloader.efi /mnt/boot/EFI/dtbloader/dtbloader.efi
+fi
+
 echo "==> Gerando hardware-configuration.nix..."
 mkdir -p /mnt/etc/nixos
 nixos-generate-config --root /mnt

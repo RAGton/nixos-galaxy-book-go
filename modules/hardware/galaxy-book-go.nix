@@ -70,15 +70,12 @@
 
   # Suporte a Device Tree (.dtb) — OBRIGATÓRIO no Galaxy Book Go.
   # Dar boot apenas via ACPI faz o sistema reiniciar assim que o driver SMMU carrega.
-  # Coloque o arquivo compilado em ./dtb/sc7180-samsung-galaxy-book-go.dtb e descomente
-  # as linhas abaixo (dtbSource) quando tiver o DTB validado para o NP340XLA.
+  # Usa qcom/sc7180-acer-aspire1.dtb (nativo do kernel mainline, mesma plataforma sc7180)
+  # como base inicial. Quando tiver sc7180-samsung-galaxy-book-go.dtb validado para
+  # sua revisão NP340XLA, substitua em hosts/galaxy/dtb/ e descomente dtbSource.
   hardware.deviceTree = {
     enable = true;
-    # name = "qcom/sc7180-samsung-galaxy-book-go.dtb";
-    # dtbSource = pkgs.runCommand "galaxy-book-go-dtbs" {} ''
-    #   mkdir -p $out/qcom
-    #   cp ${../../hosts/galaxy/dtb/sc7180-samsung-galaxy-book-go.dtb} $out/qcom/sc7180-samsung-galaxy-book-go.dtb
-    # '';
+    name = "qcom/sc7180-acer-aspire1.dtb";
   };
 
   # Em muitos firmwares UEFI Snapdragon (WoA), gravar variáveis NVRAM/EFI causa falha.

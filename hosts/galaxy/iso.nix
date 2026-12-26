@@ -22,8 +22,8 @@
 
   # Nome amigável do arquivo ISO gerado
   isoImage = {
-    isoBaseName = "nixos-galaxy-book-go-aarch64";
-    volumeID = "NIXOS_GALAXY_ARM64";
+    isoBaseName = lib.mkForce "nixos-galaxy-book-go-aarch64";
+    volumeID = lib.mkForce "NIXOS_GALAXY_ARM64";
     makeEfiBootable = true;
     makeUsbBootable = true;
   };

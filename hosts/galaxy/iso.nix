@@ -21,8 +21,9 @@
   services.getty.autologinUser = lib.mkForce username;
 
   # Nome amigável do arquivo ISO gerado
+  image.baseName = lib.mkForce "nixos-galaxy-book-go-aarch64";
+
   isoImage = {
-    isoBaseName = lib.mkForce "nixos-galaxy-book-go-aarch64";
     volumeID = lib.mkForce "NIXOS_GALAXY_ARM64";
     makeEfiBootable = true;
     makeUsbBootable = true;
@@ -49,7 +50,6 @@
     dosfstools
     e2fsprogs
     btrfs-progs
-    NetworkManager
     wget
     curl
     jq

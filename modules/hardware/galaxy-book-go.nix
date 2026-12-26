@@ -44,7 +44,6 @@
     "videocc_sc7180"
     "qcom_rpmh"
     "cmd_db"
-    "rpmh_regulator"
     "qcom_spmi_pmic"
     "pm8916_wdt"
     "simpledrm"

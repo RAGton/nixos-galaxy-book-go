@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "hindsight-docs": {
+      "source": "vectorize-io/hindsight",
+      "commit": "62a03bfc96f175e9ac155acc72f292bed9ac4449",
+      "sourceType": "github",
+      "skillPath": "skills/hindsight-docs/SKILL.md",
+      "computedHash": "c543c695239e52dd99b3a0dfb8d8d7878082e612b58b0b851ed65dfa279213bf"
+    }
+  }
+}

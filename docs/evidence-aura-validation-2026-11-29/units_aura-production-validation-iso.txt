@@ -1,0 +1,172 @@
+-[ RECORD 1 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 4f6cd7ce-159f-4f3d-8563-074fc0ff1221
+bank_id        | aura-production-validation-iso
+fact_type      | experience
+episode_id     | ep_abdc7775ea50a854
+text           | Aura inspected the conveyor log of AURA-ISO-2026 and observed that the photoeye sensor reading exceeded the tolerance threshold. | When: Tuesday, December 1, 2026 at 08:15 UTC | Involving: Aura
+metadata       | {}
+occurred_start | 2026-12-01 08:15:00+00
+created_at     | 2026-11-29 15:54:07.56328+00
+-[ RECORD 2 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | ba2eeeda-20e5-47c8-b373-fb1eabf45a79
+bank_id        | aura-production-validation-iso
+fact_type      | experience
+episode_id     | ep_abdc7775ea50a854
+text           | Aura was working on incident AURA-ISO-2026 when the conveyor line stopped with fault F-9021 and the shipment pallet was rejected. | When: December 1, 2026 | Where: warehouse | Involving: Aura | As part of incident AURA-ISO-2026 maintenance work
+metadata       | {}
+occurred_start | 2026-12-01 08:00:00+00
+created_at     | 2026-11-29 15:54:07.56328+00
+-[ RECORD 3 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | e781390a-c26d-425c-8b59-63c6f6a1b330
+bank_id        | aura-production-validation-iso
+fact_type      | experience
+episode_id     | ep_abdc7775ea50a854
+text           | Aura decided to realign the AURA-ISO-2026 conveyor sensor and reprocess the rejected pallet instead of discarding the shipment. | When: Tuesday, December 1, 2026 | Involving: Aura | To avoid discarding the shipment.
+metadata       | {}
+occurred_start | 2026-12-01 08:30:00+00
+created_at     | 2026-11-29 15:54:07.56328+00
+-[ RECORD 4 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | a7feb66d-e5d7-4c1a-a84c-88c6f716c5ac
+bank_id        | aura-production-validation-iso
+fact_type      | experience
+episode_id     | ep_abdc7775ea50a854
+text           | Aura realigned the AURA-ISO-2026 conveyor sensor with the reference target and reprocessed the rejected pallet. | When: Tuesday, December 01, 2026 at 08:45 UTC | Involving: Aura
+metadata       | {}
+occurred_start | 2026-12-01 08:45:00+00
+created_at     | 2026-11-29 15:54:07.56328+00
+-[ RECORD 5 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 6f63b214-e06c-4467-9bf0-a004877d7a66
+bank_id        | aura-production-validation-iso
+fact_type      | experience
+episode_id     | ep_abdc7775ea50a854
+text           | Aura confirmed that the realignment of AURA-ISO-2026 succeeded, the conveyor resumed without fault F-9021, and the incident was closed. | When: Tuesday, December 1, 2026 | Involving: Aura (the AI agent)
+metadata       | {}
+occurred_start | 2026-12-01 09:00:00+00
+created_at     | 2026-11-29 15:54:07.56328+00
+-[ RECORD 6 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 372596bc-078b-42b5-9692-102682dd7595
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | The photoeye sensor reading for incident AURA-ISO-2026 exceeded the tolerance threshold on Tuesday, December 1, 2026 at 08:15 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:15:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 7 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 8ef828b6-1ecc-48b5-9373-c40b131f217a
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Aura decided to realign the AURA-ISO-2026 conveyor sensor on Tuesday, December 1, 2026 at 08:30 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:30:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 8 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 758b7e72-57b1-488c-9216-c691093d0360
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Aura decided to reprocess the rejected pallet instead of discarding the shipment on Tuesday, December 1, 2026 at 08:30 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:30:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 9 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | ef33a3b6-d7ce-4efb-9fac-8d8684081692
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Aura realigned the AURA-ISO-2026 conveyor sensor with the reference target on Tuesday, December 01, 2026 at 08:45 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:45:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 10 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | d3cb923f-a08f-4049-94cd-c0b5f08f2d5f
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Aura was working on incident AURA-ISO-2026 on December 1, 2026 at 08:00 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:00:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 11 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 797574af-91f7-4ebc-a4be-2e6cbad4d6f7
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Aura is an AI agent.
+metadata       | {}
+occurred_start | 2026-12-01 09:00:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 12 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | ba3b20d7-0f78-4a08-b75f-b5f435ac2c7a
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Aura confirmed that the realignment for incident AURA-ISO-2026 succeeded on Tuesday, December 1, 2026 at 09:00 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 09:00:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 13 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 5f36dcef-5378-4873-92db-ff1cc86bab21
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | The conveyor for incident AURA-ISO-2026 resumed without fault F-9021 on Tuesday, December 1, 2026 at 09:00 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 09:00:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 14 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | ec2cf578-c4e6-408e-b5af-ebc7aaee49e0
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Incident AURA-ISO-2026 was closed on Tuesday, December 1, 2026 at 09:00 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 09:00:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 15 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 6e8415ae-9824-4e60-94e8-781a72171c3d
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Aura reprocessed the rejected pallet on Tuesday, December 01, 2026 at 08:45 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:45:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 16 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 350478a6-b83f-4fa2-81b2-6d546dce6bff
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Incident AURA-ISO-2026 occurred at a warehouse on December 1, 2026 at 08:00 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:00:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 17 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 283542a5-938c-4e2c-879a-80e842b22d57
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | The conveyor line stopped with fault F-9021 during incident AURA-ISO-2026 on December 1, 2026 at 08:00 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:00:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 18 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 89d40de4-5a75-4625-9646-738dbac07900
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | The shipment pallet was rejected during incident AURA-ISO-2026 on December 1, 2026 at 08:00 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:00:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+-[ RECORD 19 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | d0ea7abe-d012-4209-b8b6-43fd4a672fc9
+bank_id        | aura-production-validation-iso
+fact_type      | observation
+episode_id     | 
+text           | Aura inspected the conveyor log of AURA-ISO-2026 on Tuesday, December 1, 2026 at 08:15 UTC.
+metadata       | {}
+occurred_start | 2026-12-01 08:15:00+00
+created_at     | 2026-11-29 15:54:59.746351+00
+

@@ -1,0 +1,145 @@
+-[ RECORD 1 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 29d4e69b-0fae-4abd-8d79-3140577e328a
+bank_id        | aura-production-validation
+fact_type      | world
+episode_id     | 
+text           | The centrifugal analyzer calibration cycle AURA-VAL-2026 aborted with error E-4417, and the run batch was invalidated. | When: Friday, November 20, 2026 at 09:00 | Error E-4417 caused the calibration cycle to abort and the run batch to be invalidated.
+metadata       | {}
+occurred_start | 2026-11-20 09:00:00+00
+created_at     | 2026-11-29 15:42:40.218281+00
+-[ RECORD 2 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | feb7e432-6667-48fe-918a-e40550f9f751
+bank_id        | aura-production-validation
+fact_type      | world
+episode_id     | 
+text           | The team decided to recalibrate the AURA-VAL-2026 analyzer and re-run the invalidated batch rather than discard the samples. | When: November 20, 2026 | Involving: The team | To reprocess the samples without discarding them.
+metadata       | {}
+occurred_start | 2026-11-20 09:30:00+00
+created_at     | 2026-11-29 15:42:40.218281+00
+-[ RECORD 3 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 2159cd1f-60e6-4c2f-b302-103968899add
+bank_id        | aura-production-validation
+fact_type      | world
+episode_id     | 
+text           | Inspection of the calibration log showed that the sensor drift value on analyzer AURA-VAL-2026 exceeded the tolerance threshold. | When: Friday, November 20, 2026 | Where: laboratory | Diagnostic observation of a laboratory incident.
+metadata       | {}
+occurred_start | 2026-11-20 09:15:00+00
+created_at     | 2026-11-29 15:42:40.218281+00
+-[ RECORD 4 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 40b057cd-358b-4cd9-9457-0299e87f310c
+bank_id        | aura-production-validation
+fact_type      | world
+episode_id     | 
+text           | As a corrective action, the AURA-VAL-2026 analyzer was recalibrated with the reference solution, and the batch was reprocessed. | When: Friday, November 20, 2026 | To correct the laboratory incident.
+metadata       | {}
+occurred_start | 2026-11-20 09:45:00+00
+created_at     | 2026-11-29 15:42:40.218281+00
+-[ RECORD 5 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 15a49a57-f6be-4272-a795-fef0ecbe9251
+bank_id        | aura-production-validation
+fact_type      | world
+episode_id     | 
+text           | The AURA-VAL-2026 recalibration succeeded, the batch completed without error E-4417, and the laboratory incident was closed. | When: Friday, November 20, 2026 | The successful recalibration and absence of error E-4417 resulted in the incident being closed.
+metadata       | {}
+occurred_start | 2026-11-20 10:00:00+00
+created_at     | 2026-11-29 15:42:40.218281+00
+-[ RECORD 6 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | e5c08e5e-aeaf-4364-bf33-56d0392d49fb
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The team decided to re-run the invalidated batch rather than discard the samples on November 20, 2026 at 09:30.
+metadata       | {}
+occurred_start | 2026-11-20 09:30:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 7 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 3d8a92da-3d34-41e2-b122-944c5fa4e548
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | As a corrective action, the AURA-VAL-2026 analyzer was recalibrated with the reference solution on Friday, November 20, 2026 at 09:45.
+metadata       | {}
+occurred_start | 2026-11-20 09:45:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 8 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | c54c07f5-2bfe-4090-b378-8f16221e43d1
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The invalidated batch was reprocessed to correct the laboratory incident on Friday, November 20, 2026 at 09:45.
+metadata       | {}
+occurred_start | 2026-11-20 09:45:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 9 ]--+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 5fb0bf68-32b9-4644-9330-8c457a114129
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The centrifugal analyzer calibration cycle AURA-VAL-2026 aborted with error E-4417 on Friday, November 20, 2026 at 09:00.
+metadata       | {}
+occurred_start | 2026-11-20 09:00:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 10 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | caac3c9f-f7e9-44e0-9d9d-0e4f693493ef
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The batch completed without error E-4417 on Friday, November 20, 2026 at 10:00.
+metadata       | {}
+occurred_start | 2026-11-20 10:00:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 11 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 023ed93f-7bac-4fcf-9a58-05610bf5e0a8
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The laboratory incident was closed on Friday, November 20, 2026 at 10:00, following the successful recalibration and absence of error E-4417.
+metadata       | {}
+occurred_start | 2026-11-20 10:00:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 12 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 49796237-a3ae-427c-9983-b0cfff94d0ed
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The AURA-VAL-2026 recalibration succeeded on Friday, November 20, 2026 at 10:00.
+metadata       | {}
+occurred_start | 2026-11-20 10:00:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 13 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 374240ee-f18b-4359-acbc-1606aa481196
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The AURA-VAL-2026 run batch was invalidated on Friday, November 20, 2026 at 09:00.
+metadata       | {}
+occurred_start | 2026-11-20 09:00:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 14 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 42aeccd7-ef47-4ffa-87cb-e081008da3e8
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The sensor drift value on analyzer AURA-VAL-2026 exceeded the tolerance threshold, as shown by inspection of the calibration log on Friday, November 20, 2026 at 09:15.
+metadata       | {}
+occurred_start | 2026-11-20 09:15:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 15 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | 1e040887-5831-4025-a2dd-ebb301306c8f
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The calibration log inspection took place in the laboratory on Friday, November 20, 2026 at 09:15.
+metadata       | {}
+occurred_start | 2026-11-20 09:15:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+-[ RECORD 16 ]-+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+id             | af0f246d-9ee6-4ed4-950a-5598a124fb27
+bank_id        | aura-production-validation
+fact_type      | observation
+episode_id     | 
+text           | The team decided to recalibrate the AURA-VAL-2026 analyzer on November 20, 2026 at 09:30.
+metadata       | {}
+occurred_start | 2026-11-20 09:30:00+00
+created_at     | 2026-11-29 15:43:08.830139+00
+

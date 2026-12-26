@@ -1,0 +1,14 @@
+-[ RECORD 1 ]------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+episode_id | ep_abdc7775ea50a854
+bank_id    | aura-production-validation-iso
+title      | Episode: Aura, AURA-ISO-2026
+summary    | Aura was working on incident AURA-ISO-2026 when the conveyor line stopped with fault F-9021 and the shipment pallet was rejected. | When: December 1, 2026 | Where: warehouse | Involving: Aura | As par Aura inspected the conveyor log of AURA-ISO-2026 and observed that the photoeye sensor reading exce
+goal       | 
+outcome    | 
+started_at | 2026-12-01 08:00:00+00
+ended_at   | 2026-12-01 09:00:00+00
+status     | open
+metadata   | {}
+created_at | 2026-11-29 15:54:07.575707+00
+updated_at | 2026-11-29 15:54:07.575707+00
+

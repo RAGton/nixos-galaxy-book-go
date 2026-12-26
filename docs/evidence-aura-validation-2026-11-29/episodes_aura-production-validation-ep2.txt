@@ -1,0 +1,14 @@
+-[ RECORD 1 ]------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+episode_id | ep_aab3e364590053cd
+bank_id    | aura-production-validation-ep2
+title      | Episode: Aura, AURA-VAL-2026
+summary    | While working on incident AURA-VAL-2026 in the laboratory, Aura's centrifugal analyzer calibration cycle aborted with error E-4417, invalidating the run batch. | When: Friday, November 20, 2026 | Wher Aura inspected the calibration log of AURA-VAL-2026 and observed that the sensor drift exceeded the
+goal       | 
+outcome    | 
+started_at | 2026-11-20 09:00:00+00
+ended_at   | 2026-11-20 10:00:00+00
+status     | open
+metadata   | {}
+created_at | 2026-11-29 15:48:21.814029+00
+updated_at | 2026-11-29 15:48:21.814029+00
+

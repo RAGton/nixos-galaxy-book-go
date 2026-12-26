@@ -1,0 +1,8 @@
+# Backups locais e builds temporários do Nix
+backups/
+result
+result-*
+.direnv/
+*.swp
+*.swo
+.DS_Store

@@ -6,15 +6,16 @@
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
-  # Parâmetros necessários para evitar travamentos/desligamento de clocks e power domains
-  # durante o bring-up em laptops Qualcomm Windows-on-ARM (sc7180).
+  # Parâmetros validados para Samsung Galaxy Book Go (velvet-os/imagebuilder snapdragon_7c_woa).
   boot.kernelParams = [
     "clk_ignore_unused"
     "pd_ignore_unused"
     "arm64.nopauth"
     "console=tty0"
-    "earlycon=efifb"
-    "efi=novamap"
+    "efi=novamap,noruntime"
+    "deferred_probe_timeout=30"
+    "net.ifnames=0"
+    "noresume"
   ];
 
   # Módulos essenciais no initrd para enxergar armazenamento UFS, USB, teclado e vídeo no boot.
